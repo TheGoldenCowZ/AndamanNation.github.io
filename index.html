@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andaman Islands — Official Nation Site</title>
+  <meta name="description" content="Official website of Andaman Islands on EarthPol. Purpose is our Currency. Work is our Liberty.">
+  <meta name="theme-color" content="#b91c1c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" data-tab="home">
+        <img class="brand-flag" src="https://cdn.earthpol.com/nations/Andaman_Islands.png" alt="Andaman Islands flag" width="48" height="24">
+        <span class="brand-text">
+          <span class="brand-name">Andaman Islands</span>
+          <span class="brand-tag">EarthPol Nation</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <a href="#home" class="nav-link active" data-tab="home">Home</a>
+        <a href="#residents" class="nav-link" data-tab="residents">Residents</a>
+        <a href="#banora" class="nav-link" data-tab="banora">Banora Bay</a>
+        <a href="#times" class="nav-link" data-tab="times">Times</a>
+        <a href="#roadmap" class="nav-link" data-tab="roadmap">Roadmap</a>
+        <a href="#faq" class="nav-link" data-tab="faq">FAQ</a>
+      </nav>
+    </div>
+    <div class="nav-strip" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <!-- HOME (scroll sections) -->
+    <section id="home" class="panel panel--home active" aria-labelledby="home-title">
+      <p id="home-page-last-update" class="page-last-update" hidden></p>
+      <div id="section-hero" class="home-section home-section--hero">
+        <header class="home-nation-header">
+          <img
+            class="home-nation-flag"
+            src="https://cdn.earthpol.com/nations/Andaman_Islands.png"
+            alt="Andaman Islands nation flag"
+            width="256"
+            height="128"
+          >
+          <div>
+            <h1 id="home-title" class="hero-title">Andaman Islands</h1>
+            <p class="hero-motto">Purpose is our Currency. Work is our Liberty.</p>
+            <p class="hero-lead">EarthPol · Capital <strong>Rangat</strong> · Neutral nation</p>
+          </div>
+        </header>
+      </div>
+
+      <div id="section-residents" class="home-section home-section--residents-scroll">
+        <header class="home-section-header home-section-header--inline">
+          <h2 class="home-section-title">Residents</h2>
+          <p class="home-section-intro">Active nation members — hover to pause.</p>
+        </header>
+        <div class="residents-marquee" aria-label="Nation residents">
+          <div id="home-residents-marquee" class="residents-marquee-track"></div>
+        </div>
+        <p class="home-section-cta home-section-cta--tight">
+          <a href="#residents" class="btn btn-outline" data-tab="residents">Full roster &amp; party →</a>
+        </p>
+      </div>
+
+      <div id="section-map" class="home-section home-section--map">
+        <section class="map-section map-section--full" aria-label="Rangat BlueMap">
+          <div class="map-section-inner map-section-inner--bare">
+            <div class="map-header map-header--compact">
+              <span class="map-label">Rangat</span>
+              <a
+                class="map-external"
+                href="https://earthpol.com/map/#world:31677.2618034712:0:-4360.396481617448:500:0:0:0:1:flat"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Open full map ↗</a>
+            </div>
+            <div class="map-frame-wrap">
+              <iframe
+                class="map-frame"
+                title="EarthPol BlueMap — Rangat"
+                src="https://earthpol.com/map/#world:31677.2618034712:0:-4360.396481617448:500:0:0:0:1:flat"
+                sandbox="allow-same-origin allow-scripts allow-popups"
+                loading="lazy"
+              ></iframe>
+            </div>
+            <p class="map-coords muted">31677, 65, -4361</p>
+          </div>
+        </section>
+      </div>
+
+      <div id="section-stats" class="home-section home-section--stats">
+        <header class="home-section-header">
+          <p class="kicker">Nation pulse</p>
+          <h2 class="home-section-title">At a glance</h2>
+        </header>
+        <div id="home-stats-row" class="stats-row stats-row--nation" role="list"></div>
+        <p id="home-stats-source" class="home-stats-source muted" aria-live="polite"></p>
+      </div>
+
+      <div id="section-banora" class="home-section home-section--banora">
+        <header class="home-section-header">
+          <p class="kicker">PvP arena</p>
+          <h2 class="home-section-title">Banora Bay</h2>
+          <p class="home-section-intro">Nation PvP leaderboards — top fighters in the archipelago.</p>
+        </header>
+        <div id="home-banora-preview" class="leaderboard-wrap home-leaderboard-preview"></div>
+        <p class="home-section-cta">
+          <a href="#banora" class="btn btn-primary" data-tab="banora">Full leaderboards →</a>
+        </p>
+      </div>
+
+      <div id="section-times" class="home-section home-section--times">
+        <header class="home-section-header">
+          <p class="kicker">Nation newspaper</p>
+          <h2 class="home-section-title">Andaman Times</h2>
+          <p class="home-section-intro">Latest headlines from the archipelago.</p>
+        </header>
+        <div class="commodity-ticker home-times-commodity-ticker" aria-label="Rangat Exchange commodity prices">
+          <span class="commodity-ticker-label">Rangat Exchange</span>
+          <div class="commodity-ticker-viewport">
+            <div class="commodity-ticker-track"></div>
+          </div>
+        </div>
+        <div id="home-times-preview" class="times-preview-grid"></div>
+        <p class="home-section-cta">
+          <a href="#times" class="btn btn-outline" data-tab="times">Read all editions →</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- RESIDENTS -->
+    <section id="residents" class="panel panel--residents" aria-labelledby="residents-title" hidden>
+      <p id="residents-page-last-update" class="page-last-update" hidden></p>
+      <header class="section-header section-header--compact">
+        <p class="kicker">People &amp; party</p>
+        <h1 id="residents-title" class="section-title">Residents</h1>
+        <p class="section-intro">
+          Party structure, active roster, and those who helped build the nation.
+        </p>
+      </header>
+
+      <nav class="residents-subnav" aria-label="Residents page">
+        <a href="#residents-roll" class="residents-subnav-link" data-tab="residents" data-section="residents-roll">Player roll</a>
+        <a href="#residents-party" class="residents-subnav-link" data-tab="residents" data-section="residents-party">Party structure</a>
+        <a href="#roles" class="residents-subnav-link" data-tab="residents" data-section="roles">Party roles</a>
+        <a href="#residents-current" class="residents-subnav-link" data-tab="residents" data-section="residents-current">Current residents</a>
+        <a href="#residents-alumni" class="residents-subnav-link" data-tab="residents" data-section="residents-alumni">Previous contributors</a>
+      </nav>
+
+      <div id="residents-roll" class="residents-block residents-block--roll">
+        <header class="residents-block-header residents-block-header--inline">
+          <h2 class="residents-block-title">Player roll</h2>
+          <p class="home-section-intro">Active nation members — hover to pause. Click a skin for their profile.</p>
+        </header>
+        <div class="residents-marquee residents-marquee--page" aria-label="Nation residents">
+          <div id="residents-page-marquee" class="residents-marquee-track"></div>
+        </div>
+      </div>
+
+      <div id="residents-party" class="residents-block residents-block--party">
+        <div class="party-backdrop">
+          <div class="party-backdrop-flag" aria-hidden="true">
+            <img src="https://cdn.earthpol.com/nations/Andaman_Islands.png" alt="">
+          </div>
+          <div class="party-backdrop-content">
+            <header class="residents-block-header">
+              <h2 class="residents-block-title">Andamese Party structure</h2>
+              <p>Click a <strong>committee</strong>, <strong>Politburo</strong> label, role, or <strong>+</strong> slot for full pages. Open posts — message the <strong>relevant minister</strong> in-game (see <a href="#faq" data-tab="faq">FAQ</a>).</p>
+            </header>
+
+            <div id="party-pyramid" class="party-pyramid-mount" aria-label="Interactive party pyramid"></div>
+
+            <article class="card notice">
+              <h3 class="card-title">How to apply</h3>
+              <ol class="steps">
+                <li>Pick an open <strong>+</strong> slot on the <a href="#residents-party" data-tab="residents" data-section="residents-party">pyramid</a></li>
+                <li>Message the <strong>minister</strong> for that committee (Agriculture, Urban, PeaceKeepers, Finance, Culture, etc.)</li>
+                <li>Get appointed — your skin appears on the pyramid</li>
+              </ol>
+              <p class="muted">TheGoldenCowZ (General Secretary) appoints and oversees ministers; day-to-day recruitment runs through them, not the King.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div id="residents-current" class="residents-block">
+        <header class="residents-block-header">
+          <h2 class="residents-block-title">Current residents</h2>
+          <p>Active nation members — select a profile for party role and Banora Bay stats.</p>
+        </header>
+        <div id="residents-grid" class="residents-grid" aria-label="Current residents"></div>
+      </div>
+
+      <div id="residents-alumni" class="residents-block">
+        <header class="residents-block-header">
+          <h2 class="residents-block-title">Previous contributors</h2>
+          <p>Former residents and appointees who served Andaman Islands. Add names in <code>js/data.js</code> under <code>previousContributors</code>.</p>
+        </header>
+        <div id="contributors-grid" class="contributors-grid" aria-label="Previous contributors"></div>
+      </div>
+    </section>
+
+    <!-- RESIDENT PROFILE (dynamic) -->
+    <section id="resident" class="panel" hidden aria-live="polite"></section>
+
+    <!-- ROLE PAGE (dynamic) -->
+    <section id="role" class="panel" hidden aria-live="polite"></section>
+
+    <!-- BANORA BAY -->
+    <section id="banora" class="panel" aria-labelledby="banora-title" hidden>
+      <p id="banora-page-last-update" class="page-last-update" hidden></p>
+      <header class="section-header">
+        <p class="kicker">PvP arena</p>
+        <h1 id="banora-title" class="section-title">Banora Bay</h1>
+        <p class="section-intro">
+          Official Andaman Islands PvP arena. Leaderboards show <strong>KitPvP stats</strong> for nation residents, synced from EarthPol Observatory.
+        </p>
+      </header>
+      <div class="banora-hero card">
+        <h2 class="card-title">Nation leaderboards</h2>
+        <p>Click a player to view their resident profile.</p>
+      </div>
+      <div id="banora-leaderboard" class="leaderboard-wrap"></div>
+    </section>
+
+    <!-- ANDAMAN TIMES -->
+    <section id="times" class="panel" aria-labelledby="times-page-title" hidden>
+      <p id="times-page-last-update" class="page-last-update" hidden></p>
+      <header class="section-header times-masthead">
+        <p class="kicker">The official gazette</p>
+        <h1 id="times-page-title" class="section-title times-logo">Andaman Times</h1>
+      </header>
+      <div class="commodity-ticker times-commodity-ticker" aria-label="Rangat Exchange commodity prices">
+        <span class="commodity-ticker-label">Rangat Exchange</span>
+        <div class="commodity-ticker-viewport">
+          <div class="commodity-ticker-track"></div>
+        </div>
+      </div>
+      <div id="times-featured-mount"></div>
+      <div id="times-articles-mount" class="times-articles"></div>
+      <p class="times-footer-note muted"><a href="#home" data-tab="home">← Home</a></p>
+    </section>
+
+    <!-- ROADMAP -->
+    <section id="roadmap" class="panel" aria-labelledby="roadmap-title" hidden>
+      <header class="section-header">
+        <p class="kicker">Nation plans</p>
+        <h1 id="roadmap-title" class="section-title">Roadmap</h1>
+        <p id="roadmap-intro" class="section-intro"></p>
+      </header>
+      <div id="roadmap-mount" class="roadmap"></div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="panel" aria-labelledby="faq-title" hidden>
+      <header class="section-header">
+        <p class="kicker">Common questions</p>
+        <h1 id="faq-title" class="section-title">FAQ</h1>
+      </header>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>How do I join Andaman Islands?</summary>
+          <p><strong>Rangat is open.</strong> Anyone can join the capital town on EarthPol — you do not need party approval to become a resident. Settle in Rangat, then explore nation life, Banora Bay, and party roles when you are ready.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How is the Andamese Party structured?</summary>
+          <p>Work is outsourced down the pyramid as much as possible:</p>
+          <p><a href="#residents/TheGoldenCowZ">TheGoldenCowZ</a> (King / General Secretary) appoints and oversees <strong>ministers</strong> (Politburo). Each <strong>minister</strong> chairs a <strong>Central Committee</strong> — Finance, Culture, Agriculture, Urban Development, PeaceKeepers, and more. Each committee has <strong>four recruit slots</strong> (open <strong>+</strong> positions on the <a href="#residents-party" data-tab="residents" data-section="residents-party">party pyramid</a>).</p>
+          <p>Ministers run day-to-day recruitment for their committees; the General Secretary focuses on minister appointments and exceptional matters.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I apply for a party or committee role?</summary>
+          <p>Find an open <strong>+</strong> slot on the <a href="#residents-party" data-tab="residents" data-section="residents-party">party pyramid</a>, then message the <strong>relevant minister</strong> in-game — not the King as your first step. If you are appointed, your skin appears on the pyramid under that committee.</p>
+          <p>Second-wave recruitment: ministers and committee chairs handle most applications. Contact <a href="#residents/TheGoldenCowZ">TheGoldenCowZ</a> only for exceptional issues (e.g. a vacant minister post), not routine committee slots.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which minister should I contact?</summary>
+          <p>Message the minister for the area you want to serve:</p>
+          <p><strong>Agriculture</strong> — <a href="#residents/Zaksmak8113">Zaksmak8113</a> · <strong>Urban Development</strong> — <a href="#residents/Zumba__">Zumba__</a> · <strong>PeaceKeepers</strong> — <a href="#residents/Gisa1327">Gisa1327</a></p>
+          <p><strong>Finance</strong>, <strong>Culture</strong>, and <strong>Nation Ambassador</strong> posts are open — watch the <a href="#residents-party" data-tab="residents" data-section="residents-party">pyramid</a> for who holds each minister slot, or ask in nation chat.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What does the General Secretary (King) do?</summary>
+          <p><a href="#residents/TheGoldenCowZ">TheGoldenCowZ</a> is General Secretary of the Andamese Party and King of Andaman Islands. He appoints and oversees <strong>ministers</strong>; ministers run Central Committees and recruit into committee slots. He is not the default contact for everyday committee applications — use the minister for your area first (see <a href="#residents-party" data-tab="residents" data-section="residents-party">party structure</a>).</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where is Banora Bay?</summary>
+          <p>Our nation PvP arena — stats on the <a href="#banora" data-tab="banora">Banora Bay</a> page.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where is the capital?</summary>
+          <p><strong>Rangat</strong> — <a href="#section-map" data-tab="home" data-section="section-map">view on the home map</a> (31677, 65, -4361).</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Andaman Islands · EarthPol · <span id="year"></span></p>
+    <p class="footer-motto">Purpose is our Currency. Work is our Liberty.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/earthpol.js"></script>
+  <script src="js/earthpol-cache.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "andaman-nationsite",
+  "private": true,
+  "scripts": {
+    "sync:earthpol": "node scripts/sync-earthpol.mjs"
+  }
+}

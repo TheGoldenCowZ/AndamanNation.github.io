@@ -1,0 +1,423 @@
+{
+  "syncedAt": "2026-05-22T10:38:15.455Z",
+  "nationUuid": "be414673-a3e6-4720-a3e2-0533de3fe640",
+  "nation": {
+    "towns": 1,
+    "residents": 18,
+    "balance": 282,
+    "balanceCurrency": "§",
+    "claimedChunks": 649,
+    "capital": "Rangat",
+    "kingName": "TheGoldenCowZ",
+    "sampledAt": "2026-05-22T10:00:01.000Z"
+  },
+  "residents": {
+    "TheGoldenCowZ": {
+      "player": {
+        "uuid": "feb16ef3-7ee6-4181-99c9-8dadc7150bd5",
+        "name": "TheGoldenCowZ",
+        "balance": 1419,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-02-16T15:00:03.000Z",
+        "lastSeenAt": "2026-05-21T18:01:07.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": {
+        "player": "TheGoldenCowZ",
+        "kills": 17,
+        "deaths": 34,
+        "assists": 22,
+        "kd": 0.5,
+        "bestStreak": 3,
+        "currentStreak": 0,
+        "damage": 1438,
+        "damageTaken": 2800.5,
+        "bowShots": 116,
+        "bowHits": 46,
+        "bowAccuracy": 39.7,
+        "updatedAt": "2026-05-13T12:32:36.000Z"
+      }
+    },
+    "Gisa1327": {
+      "player": {
+        "uuid": "7c2f0d0d-9071-47b9-bea3-a629fc2e4b83",
+        "name": "Gisa1327",
+        "balance": 1077,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-02-15T19:43:39.000Z",
+        "lastSeenAt": "2026-05-22T09:43:12.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": {
+        "player": "Gisa1327",
+        "kills": 37,
+        "deaths": 40,
+        "assists": 22,
+        "kd": 0.93,
+        "bestStreak": 4,
+        "currentStreak": 0,
+        "damage": 2562.1,
+        "damageTaken": 4311.8,
+        "bowShots": 81,
+        "bowHits": 20,
+        "bowAccuracy": 24.7,
+        "updatedAt": "2026-05-10T18:16:30.000Z"
+      }
+    },
+    "Filip_pipe": {
+      "player": {
+        "uuid": "16816ea5-3ea4-4e73-a96e-a92ea8475afc",
+        "name": "Filip_pipe",
+        "balance": 349,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-03-29T11:53:52.000Z",
+        "lastSeenAt": "2026-04-07T20:32:46.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "Zaksmak8113": {
+      "player": {
+        "uuid": "08774863-2e77-4424-805d-6a1de5671c31",
+        "name": "Zaksmak8113",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-02-20T18:00:03.000Z",
+        "lastSeenAt": "2026-05-21T15:04:13.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": {
+        "player": "Zaksmak8113",
+        "kills": 15,
+        "deaths": 12,
+        "assists": 8,
+        "kd": 1.25,
+        "bestStreak": 4,
+        "currentStreak": 0,
+        "damage": 743,
+        "damageTaken": 1287.7,
+        "bowShots": 15,
+        "bowHits": 7,
+        "bowAccuracy": 46.7,
+        "updatedAt": "2026-05-16T19:25:36.000Z"
+      }
+    },
+    "Jfizzle9000": {
+      "player": {
+        "uuid": "19f31d38-7b40-4cd4-8df2-ba775cfd7af5",
+        "name": "Jfizzle9000",
+        "balance": 9,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-03T17:00:14.000Z",
+        "lastSeenAt": "2026-05-15T19:30:37.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "Zumba__": {
+      "player": {
+        "uuid": "363e3c3f-3de5-4a5d-8a70-af0ae797084d",
+        "name": "Zumba__",
+        "balance": 1451,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-02-27T16:54:34.000Z",
+        "lastSeenAt": "2026-05-19T13:38:44.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": {
+        "player": "Zumba__",
+        "kills": 2,
+        "deaths": 4,
+        "assists": 3,
+        "kd": 0.5,
+        "bestStreak": 1,
+        "currentStreak": 0,
+        "damage": 191.8,
+        "damageTaken": 838.2,
+        "bowShots": 0,
+        "bowHits": 0,
+        "bowAccuracy": null,
+        "updatedAt": "2026-05-13T12:32:36.000Z"
+      }
+    },
+    "Giasaspaidiamou": {
+      "player": {
+        "uuid": "0ded65f1-9bc6-42a2-a1a0-f1ddd0d2d6a1",
+        "name": "Giasaspaidiamou",
+        "balance": 62,
+        "balanceCurrency": "§",
+        "registeredAt": "2025-12-19T01:16:16.000Z",
+        "lastSeenAt": "2026-04-20T12:44:14.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "CejjyMan": {
+      "player": {
+        "uuid": "cf890227-f50c-4842-8c23-c2ef53b6a45e",
+        "name": "CejjyMan",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-04-27T23:28:06.000Z",
+        "lastSeenAt": "2026-04-30T07:12:47.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "ender_hysteria": {
+      "player": {
+        "uuid": "0fc2b3fa-31c3-4da3-a4ec-21e04186b667",
+        "name": "ender_hysteria",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-04-30T07:57:21.000Z",
+        "lastSeenAt": "2026-04-30T08:14:40.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "DualVolcano2999": {
+      "player": {
+        "uuid": "ce4d6237-bc7c-46e7-bcba-70805e64eff2",
+        "name": "DualVolcano2999",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-02T19:00:17.000Z",
+        "lastSeenAt": "2026-05-04T01:30:05.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "Adeeeeeeeee12": {
+      "player": {
+        "uuid": "6e8f3a51-2de4-4333-8cd8-2a882727777a",
+        "name": "Adeeeeeeeee12",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-03T18:00:16.000Z",
+        "lastSeenAt": "2026-05-03T17:27:13.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "555oli": {
+      "player": {
+        "uuid": "730cc104-60f5-48a8-b4ff-8aebb50e443d",
+        "name": "555oli",
+        "balance": 469,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-05T16:54:38.000Z",
+        "lastSeenAt": "2026-05-18T18:00:22.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "blademaster6579": {
+      "player": {
+        "uuid": "a5aad0e7-ccea-4054-973e-bd839f9f2215",
+        "name": "blademaster6579",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-06T11:27:46.000Z",
+        "lastSeenAt": "2026-05-10T11:47:15.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "NURSINGhomes": {
+      "player": {
+        "uuid": "9ac38548-fad5-4554-bc4f-45a0e049f8f1",
+        "name": "NURSINGhomes",
+        "balance": 31,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-07T08:00:09.000Z",
+        "lastSeenAt": "2026-05-22T09:01:16.000Z",
+        "townName": "Pirate_Ship",
+        "nationName": "Borealia"
+      },
+      "kitpvp": null
+    },
+    "iKeyLogOMG": {
+      "player": {
+        "uuid": "0adbe431-1665-4513-a265-e5a2845dd8bf",
+        "name": "iKeyLogOMG",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2025-12-19T01:16:19.000Z",
+        "lastSeenAt": "2026-05-08T15:07:58.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "Russertlog": {
+      "player": {
+        "uuid": "9c159f71-bcb0-4511-929f-a1f9e2d4fa71",
+        "name": "Russertlog",
+        "balance": 346,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-01-31T20:00:17.000Z",
+        "lastSeenAt": "2026-05-10T15:22:35.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": {
+        "player": "Russertlog",
+        "kills": 37,
+        "deaths": 21,
+        "assists": 2,
+        "kd": 1.76,
+        "bestStreak": 19,
+        "currentStreak": 0,
+        "damage": 1162,
+        "damageTaken": 1038.2,
+        "bowShots": 32,
+        "bowHits": 1,
+        "bowAccuracy": 3.1,
+        "updatedAt": "2026-03-16T14:37:33.000Z"
+      }
+    },
+    "AidenGoblin": {
+      "player": {
+        "uuid": "70226d68-78b9-4de4-8f60-4dd37ccfdba4",
+        "name": "AidenGoblin",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-12T00:00:09.000Z",
+        "lastSeenAt": "2026-05-11T23:57:16.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "ProJam3": {
+      "player": {
+        "uuid": "ff9b6bee-fc8e-441a-bd2c-c29b5b8cefc7",
+        "name": "ProJam3",
+        "balance": 178,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-11T13:58:16.000Z",
+        "lastSeenAt": "2026-05-14T12:48:48.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "DJP130": {
+      "player": {
+        "uuid": "c91a7e94-a52d-4b1c-8021-2d12a7a74f18",
+        "name": "DJP130",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-05-16T22:00:08.000Z",
+        "lastSeenAt": "2026-05-16T22:50:53.000Z",
+        "townName": "Rangat",
+        "nationName": "Andaman_Islands"
+      },
+      "kitpvp": null
+    },
+    "rudzis": {
+      "player": {
+        "uuid": "93b28125-5261-421e-a091-dd1301a30362",
+        "name": "rudzis",
+        "balance": 0,
+        "balanceCurrency": "§",
+        "registeredAt": "2026-03-22T09:00:14.000Z",
+        "lastSeenAt": "2026-04-09T14:23:13.000Z",
+        "townName": null,
+        "nationName": null
+      },
+      "kitpvp": null
+    }
+  },
+  "banoraLeaderboard": [
+    {
+      "player": "Russertlog",
+      "kills": 37,
+      "deaths": 21,
+      "assists": 2,
+      "kd": 1.76,
+      "bestStreak": 19,
+      "currentStreak": 0,
+      "damage": 1162,
+      "damageTaken": 1038.2,
+      "bowShots": 32,
+      "bowHits": 1,
+      "bowAccuracy": 3.1,
+      "updatedAt": "2026-03-16T14:37:33.000Z"
+    },
+    {
+      "player": "Gisa1327",
+      "kills": 37,
+      "deaths": 40,
+      "assists": 22,
+      "kd": 0.93,
+      "bestStreak": 4,
+      "currentStreak": 0,
+      "damage": 2562.1,
+      "damageTaken": 4311.8,
+      "bowShots": 81,
+      "bowHits": 20,
+      "bowAccuracy": 24.7,
+      "updatedAt": "2026-05-10T18:16:30.000Z"
+    },
+    {
+      "player": "TheGoldenCowZ",
+      "kills": 17,
+      "deaths": 34,
+      "assists": 22,
+      "kd": 0.5,
+      "bestStreak": 3,
+      "currentStreak": 0,
+      "damage": 1438,
+      "damageTaken": 2800.5,
+      "bowShots": 116,
+      "bowHits": 46,
+      "bowAccuracy": 39.7,
+      "updatedAt": "2026-05-13T12:32:36.000Z"
+    },
+    {
+      "player": "Zaksmak8113",
+      "kills": 15,
+      "deaths": 12,
+      "assists": 8,
+      "kd": 1.25,
+      "bestStreak": 4,
+      "currentStreak": 0,
+      "damage": 743,
+      "damageTaken": 1287.7,
+      "bowShots": 15,
+      "bowHits": 7,
+      "bowAccuracy": 46.7,
+      "updatedAt": "2026-05-16T19:25:36.000Z"
+    },
+    {
+      "player": "Zumba__",
+      "kills": 2,
+      "deaths": 4,
+      "assists": 3,
+      "kd": 0.5,
+      "bestStreak": 1,
+      "currentStreak": 0,
+      "damage": 191.8,
+      "damageTaken": 838.2,
+      "bowShots": 0,
+      "bowHits": 0,
+      "bowAccuracy": null,
+      "updatedAt": "2026-05-13T12:32:36.000Z"
+    }
+  ]
+}
